@@ -1,2 +1,7 @@
 /* Colors used: #596D48 (Create account), #E5E7EB (border color for inputs */
 
+@font-face {
+  font-family: "Nord";
+  src: url("./fonts/Norse-Bold.woff2") format("woff2");
+}
+
