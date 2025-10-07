@@ -48,12 +48,11 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 50px;
   width: 60%;
 }
 
 #top > p {
-  font-size: 1.8rem;
+  font-size: 1.6rem;
   max-width: 80%;
   font-weight: 600;
 }
@@ -66,28 +65,85 @@ img {
   margin-top: 0;
 }
 
-#top, #mid, #bot {
-  height: 33%;
+#top, #bot {
+  min-height: 35%;
 }
 
 #top {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-
+  background-color: rgb(240, 240, 240);
+  padding: 30px 50px;
 }
 
 #mid {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  margin: 50px 0;
+  gap: 20px;
+  margin: 0;
+  padding: 60px 50px 30px;
+  min-height: 20%;
+  box-shadow: 5px 5px 5px lightgray;
+}
+
+#mid > div {
+  display: flex;
+  gap: 50px;
+}
+
+#mid > div > div {
+  display: flex;
+  flex-direction: column;
+}
+
+fieldset {
+  border: none;
+}
+
+label {
+  font-size: 0.9rem;
+  font-family: sans-serif;
+  font-weight: 700;
+  color: #363636;
+  letter-spacing: 0.1rem;
+}
+
+input {
+  height: 25px;
+  width: 300px;
+  border: 1px solid #E5E7EB;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: blue;
+}
+
+input:invalid {
+  outline: none;
+  border-color: red;
+}
+
+legend {
+  position: absolute;
+  top: 20px;
+  left: 50px;
+  font-family: system-ui;
+  font-size: 1.6rem;
+  font-weight: 700;
 }
 
 #bot {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
+  padding: 30px 50px;
+  background-color: rgb(240, 240, 240);
 }
 
 button {
