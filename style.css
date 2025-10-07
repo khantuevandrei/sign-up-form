@@ -74,16 +74,41 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
+
 }
 
 #mid {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  margin: 50px 0;
 }
 
 #bot {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
+}
+
+button {
+  width: fit-content;
+  background-color: #5a7a3f;
+  border: none;
+  font-family: system-ui;
+  font-size: 1.2rem;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+#bot > p {
+  font-family: system-ui;
+  font-size: 1.2rem;
+}
+
+a {
+  text-decoration: none;
+  color: #5a7a3f;
+  font-weight: 700;
 }
