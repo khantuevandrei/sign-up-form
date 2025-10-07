@@ -5,3 +5,40 @@
   src: url("./fonts/Norse-Bold.woff2") format("woff2");
 }
 
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#container {
+  display: flex;
+  height: 100vh;
+}
+
+#left {
+  border: 1px solid;
+  width: 40%;
+  background-image: url("./images/background.avif");
+  background-size: cover;
+}
+
+#logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: relative;
+  top: 20%;
+  height: 15%;
+}
+
+#logo p {
+  font-family: "Nord";
+  font-size: 4rem;
+  color: white;
+
+}
+
+img {
+  height: 90%;
+}
