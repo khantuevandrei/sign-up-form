@@ -34,7 +34,7 @@ body {
 
 #logo p {
   font-family: "Nord";
-  font-size: 4rem;
+  font-size: 7rem;
   color: white;
 
 }
@@ -44,6 +44,7 @@ img {
 }
 
 #right {
+  font-family: system-ui;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -51,8 +52,38 @@ img {
   width: 60%;
 }
 
-#right > div p {
-  font-size: 2rem;
-  max-width: 60%;
-  font-weight: 500;
+#top > p {
+  font-size: 1.8rem;
+  max-width: 80%;
+  font-weight: 600;
+}
+
+#top > p:first-child {
+  margin-bottom: 0;
+}
+
+#top > p:nth-child(2) {
+  margin-top: 0;
+}
+
+#top, #mid, #bot {
+  height: 33%;
+}
+
+#top {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+#mid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#bot {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
